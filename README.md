@@ -1,2 +1,2 @@
 # hotel-booking-system
-Hotel booking platform focused on system design, concurrency, scalability, and backend engineering.
+Java・Spring Bootを用いたホテル予約システムの設計・開発
